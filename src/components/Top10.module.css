@@ -1,0 +1,92 @@
+.top10 {
+  width: 100%;
+  background: #1d1f22;
+  padding: 40px 0;
+}
+
+.container {
+  width: 95%;
+  margin: auto;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  overflow-x: auto;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.titleCard {
+  min-width: 340px;
+  height: 210px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #242846, #46215d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.titleCard h2 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card {
+  min-width: 255px;
+  height: 210px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #242846, #46215d);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.number {
+  position: absolute;
+  left: 18px;
+  top: 5px;
+  font-size: 92px;
+  font-weight: 800;
+  color: #3478ff;
+  opacity: 0.9;
+  line-height: 1;
+}
+
+.poster {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-left: 70px;
+  z-index: 2;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .titleCard {
+    min-width: 260px;
+    height: 170px;
+  }
+
+  .card {
+    min-width: 220px;
+    height: 170px;
+  }
+
+  .number {
+    font-size: 70px;
+  }
+
+  .poster {
+    width: 100px;
+    height: 145px;
+    margin-left: 55px;
+  }
+}
